@@ -1,5 +1,5 @@
 # Test Dockerfile for running tests on Linux
-FROM rust:1.92-bookworm
+FROM rust:1.94-bookworm
 
 WORKDIR /app
 
